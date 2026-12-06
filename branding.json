@@ -1,0 +1,20 @@
+{
+  "developer": {
+    "name": "Reza Arouzi",
+    "role": "Developer & Designer",
+    "site": "https://YOUR-WEBSITE.example"
+  },
+  "flora": {
+    "name": "Flora Space",
+    "tagline": "خرید و وریفای اکانت‌های هوش مصنوعی",
+    "site": "https://FLORA-SPACE.example"
+  },
+  "github": {
+    "repo": "YOUR-USERNAME/flora-guard"
+  },
+  "banner": {
+    "title": "وریفای و خرید اکانت‌های هوش مصنوعی",
+    "subtitle": "ChatGPT · Claude · Gemini و بیشتر — تحویل سریع و مطمئن",
+    "button": "ورود به سایت"
+  }
+}
